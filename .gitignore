@@ -1,0 +1,5 @@
+node_modules/
+dist/
+worker.js
+*.local
+.DS_Store
